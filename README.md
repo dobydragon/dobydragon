@@ -17,9 +17,10 @@
 
 ### 🧑‍💻 About me
 
-- 📱 **3+ years** shipping cross-platform mobile apps with **Flutter & Dart** (Android & iOS).
+- 📱 **4 years** building and shipping cross-platform apps with **Flutter & Dart** (Android, iOS & web) — **5 apps** live on Google Play and the App Store.
 - 🏢 **Flutter Developer at [ZAD Solutions](https://www.zadsolutions.com)** — HR & attendance apps on an **Odoo** backend.
-- 🎓 **Flutter Instructor at MASA Academy** — teaching Flutter and mentoring students on real projects.
+- 🚦 Testing and CI/CD: unit & widget tests, **GitLab CI** on every push, **Fastlane** releases to both stores.
+- 🎓 Former **Flutter instructor** (MASA Academy, Al Mentor) — taught 300+ university students through hands-on projects.
 - 🌍 Bilingual delivery: complete **Arabic (RTL)** support is a feature, not an afterthought.
 - 🎓 B.Sc. Computer Science — Modern Academy (GPA 3.6), graduation project *Blind Assistant Glasses* (A+).
 - 📍 Cairo, Egypt — open to full-time roles and freelance Flutter projects.
@@ -33,8 +34,9 @@
 | Area | Tools |
 |---|---|
 | **Mobile** | Flutter, Dart, Material 3, responsive layouts, animations |
-| **State & architecture** | Bloc / Cubit, clean layering, dependency injection |
-| **Backend & data** | Firebase (Auth, Firestore, Storage, FCM), Supabase, Odoo, REST with Dio, Hive |
+| **State & architecture** | Bloc / Cubit, Provider, Clean Architecture (feature-first), GoRouter, dependency injection |
+| **Backend & data** | Firebase (Auth, Firestore, Storage, Cloud Functions, FCM, Remote Config, Crashlytics), Supabase, Odoo, REST with Dio, Hive |
+| **Testing & CI/CD** | Unit, widget & integration tests, Firestore rules tests (Emulator), GitLab CI, Fastlane, TestFlight |
 | **Product features** | GPS geofencing, push notifications, localization & RTL, dark mode, real-time chat |
 | **Also** | Python, Raspberry Pi & Arduino (robotics side project), static web (HTML / CSS / JS) |
 
@@ -98,8 +100,10 @@ Arabic learning hub for investing & trading with Islamic rulings: lessons from z
 ### 💼 Experience
 
 - **ZAD Solutions** — Flutter Developer · *Jan 2025 – Present*
-- **Arab DT** — Flutter Developer · *2024 – 2025*
-- **MASA Academy** — Flutter Instructor (part-time) · *2024 – Present*
+- **Arab DT** — Flutter Developer · *Mar 2024 – Dec 2024*
+- **Freelance** — Flutter Developer & professional development · *Sep 2023 – Jun 2024*
+- **Al Mentor** — Flutter Instructor · *Sep 2023 – Dec 2023*
+- **MASA Academy** — Flutter Instructor · *Mar 2023 – Aug 2023*
 
 ---
 
